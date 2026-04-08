@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Edit Ticket Status</h2>
+<form method="POST">
+  <label>Status:</label>
+  <select name="status">
+    <option value="Open" {% if ticket[4]=='Open' %}selected{% endif %}>Open</option>
+    <option value="In Progress" {% if ticket[4]=='In Progress' %}selected{% endif %}>In Progress</option>
+    <option value="Resolved" {% if ticket[4]=='Resolved' %}selected{% endif %}>Resolved</option>
+    <option value="Closed" {% if ticket[4]=='Closed' %}selected{% endif %}>Closed</option>
+  </select>
+  <button type="submit">Update</button>
+</form>
+{% endblock %}

@@ -1,0 +1,88 @@
+:root {
+  --color1: #cb997e;
+  --color2: #ddbea9;
+  --color3: #ffe8d6;
+  --color4: #b7b7a4;
+  --color5: #6b705c;
+  --color6: #355070;
+  --color7: #6d597a;
+  --color8: #b56576;
+  --color9: #e56b6f;
+  --color10: #eaac8b;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background-color: var(--color3);
+  color: var(--color5);
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: var(--color6);
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+a {
+  color: var(--color6);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--color8);
+}
+
+.container {
+  width: 80%;
+  margin: 25px auto;
+  background: var(--color2);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+button {
+  background-color: var(--color8);
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: var(--color9);
+}
+
+input, textarea, select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 8px;
+  margin-bottom: 15px;
+  border: 1px solid var(--color4);
+  border-radius: 5px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--color3);
+}
+
+th {
+  background: var(--color10);
+  color: white;
+  padding: 10px;
+}
+
+td {
+  border: 1px solid var(--color4);
+  text-align: center;
+  padding: 10px;
+}
+
+tr:nth-child(even) {
+  background-color: var(--color2);
+}

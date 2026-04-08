@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>All Tickets</h2>
+<table>
+  <tr>
+    <th>ID</th>
+    <th>Title</th>
+    <th>Category</th>
+    <th>Status</th>
+    <th>Actions</th>
+  </tr>
+  {% for ticket in tickets %}
+  <tr>
+    <td>{{ ticket[0] }}</td>
+    <td>{{ ticket[1] }}</td>
+    <td>{{ ticket[2] }}</td>
+    <td>{{ ticket[4] }}</td>
+    <td>
+      <a href="{{ url_for('view', ticket_id=ticket[0]) }}">View</a> |
+      <a href="{{ url_for('edit', ticket_id=ticket[0]) }}">Edit</a> |
+      <a href="{{ url_for('delete', ticket_id=ticket[0]) }}" onclick="return confirm('Delete this ticket?');">Delete</a>
+    </td>
+  </tr>
+  {% endfor %}
+</table>
+{% if not tickets %}
+<p>No tickets yet. <a href="{{ url_for('create') }}">Create one</a>.</p>
+{% endif %}
+{% endblock %}

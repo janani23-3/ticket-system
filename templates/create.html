@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Create New Ticket</h2>
+<form method="POST">
+  <label>Title:</label>
+  <input type="text" name="title" required>
+  
+  <label>Category:</label>
+  <input type="text" name="category" required>
+  
+  <label>Description:</label>
+  <textarea name="description" rows="4" required></textarea>
+  
+  <button type="submit">Submit Ticket</button>
+</form>
+{% endblock %}
